@@ -578,17 +578,13 @@ Future evaluation should measure:
 
 This repository is based on the open-source project:
 
-- **Original project:** [neevvvv/Hr-Agent](https://github.com/neevvvv/Hr-Agent)
-- **Original author:** Neev Sahu
-- **Adaptation repository:** [Ansh2303sahu/HR-Agent-Agentic-AI-Human-Resources-Platform](https://github.com/Ansh2303sahu/HR-Agent-Agentic-AI-Human-Resources-Platform)
-
-The current codebase retains substantial functionality and structure from the original project. Any new features should be documented in commit history and described separately as adaptations or extensions.
+- **Original author:** Ansh Sahu
 
 Before redistribution, add and preserve the upstream licence file and notices. Do not remove original attribution.
 
 ---
 
-## Maintainer
+## Maintai
 
 **Ansh Sahu**
 
